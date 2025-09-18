@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Etiquetas HTML — Catálogo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+
+    <header class="title">
+      <h1>Etiquetas HTML</h1>
+    </header>
+
+   
+    <section class="left" aria-label="Cuadrícula de etiquetas HTML">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+        <div class="note">Haz clic en una etiqueta para ver información</div>
+        <div style="font-size:13px;color:var(--muted)">
+          Páginas: <span id="currentPageLabel">1</span>/<span id="totalPagesLabel">1</span>
+        </div>
+      </div>
+
+      <div class="grid" id="tagsGrid" role="list"></div>
+
+      <div class="pagination" style="margin-top:16px;">
+        <button id="prevBtn" class="pager-btn">Anterior</button>
+        <button id="nextBtn" class="pager-btn">Siguiente</button>
+      </div>
+    </section>
+
+ 
+    <aside class="right" aria-label="Panel de detalles">
+
+      <div class="meta">
+        <div>
+          <div style="font-size:13px;color:var(--muted)">Cantidad de etiquetas</div>
+          <div class="count" id="totalCount">0</div>
+        </div>
+        <div class="legend">
+          <div style="font-weight:700">Leyenda</div>
+          <div>• clic encima de la etiqueta<br>• visualizar información de la etiqueta lado derecho</div>
+        </div>
+      </div>
+
+      <div class="panel" id="descripcionPanel">
+        <h2>Descripción</h2>
+        <p class="muted" id="descripcion">Selecciona una etiqueta a la izquierda para ver su descripción.</p>
+      </div>
+
+      <div class="panel" id="ejemploPanel">
+        <h2>Ejemplo de uso</h2>
+        <pre class="code" id="ejemplo">&lt;!-- El ejemplo aparecerá aquí --&gt;</pre>
+      </div>
+
+      <div class="panel" id="extraPanel">
+        <h2>Elemento adicional</h2>
+        <p class="extra" id="adicional">Atributos, variantes y notas aparecerán aquí.</p>
+      </div>
+
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
